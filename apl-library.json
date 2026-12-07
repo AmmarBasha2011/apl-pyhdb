@@ -1,0 +1,20 @@
+{
+  "name": "pyhdb",
+  "package": "pyhdb",
+  "version": "1.0.0",
+  "title": "مكتبة pyhdb — مكتبة pyhdb للغة APL للغة APL",
+  "description": "مكتبة pyhdb للغة APL. كلمات عربية للغة APL تلف حزمة pyhdb.",
+  "entry": "pyhdb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyhdb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyhdb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyhdb"
+}
