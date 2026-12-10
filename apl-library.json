@@ -3,7 +3,7 @@
  "package": "pyhdb",
  "version": "1.0.0",
  "title": "مكتبة pyhdb للغة APL",
- "description": "مكتبة pyhdb للغة APL. كلمات عربية للغة APL تلف حزمة pyhdb.",
+ "description": "الاتصال بقواعد SAP HANA بأسماء عربية: المصادقة والمؤشّرات والترميز.",
  "entry": "pyhdb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
